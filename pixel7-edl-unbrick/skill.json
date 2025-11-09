@@ -1,0 +1,31 @@
+{
+  "name": "pixel7-edl-unbrick",
+  "version": "1.0.0",
+  "description": "Emergency recovery automation for bricked Google Pixel 7 devices with locked bootloader",
+  "author": "Claude Code",
+  "tags": ["android", "pixel", "unbrick", "edl", "recovery", "fastboot", "qualcomm"],
+  "category": "device-recovery",
+  "platform": "windows",
+  "requires": {
+    "os": ["windows", "linux-wsl"],
+    "tools": ["fastboot", "adb", "python3"],
+    "optional": ["qfil", "qualcomm-drivers"]
+  },
+  "capabilities": [
+    "Device diagnostics",
+    "Locked bootloader bypass",
+    "EDL mode entry",
+    "QFIL flash automation",
+    "Recovery mode navigation"
+  ],
+  "files": {
+    "main": "pixel7_edl_unbrick.bat",
+    "python": "pixel7_unbrick_tool.py",
+    "docs": "PIXEL7_EDL_UNBRICK_README.md"
+  },
+  "compatibility": {
+    "devices": ["Pixel 7", "Pixel 7 Pro"],
+    "codenames": ["panther", "cheetah"],
+    "android_versions": ["13", "14", "15"]
+  }
+}
